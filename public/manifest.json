@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "A Discord Category Sender",
+  "version": "1.0",
+  "description": "A Chrome extension built with React",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "logo192.png",
+      "48": "logo192.png",
+      "128": "logo192.png"
+    }
+  },
+  "permissions": [
+    "activeTab"
+  ]
+  
+}       
